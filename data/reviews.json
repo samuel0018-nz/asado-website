@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-11-28T23:47:30.690Z",
+  "updatedAt": "2026-11-30T00:31:30.038Z",
   "source": "google_business_profile",
   "reviews": [
+    {
+      "id": "AbFvOqlEq_DuQ1TQ_Xo55dGOvARu4xuph5R5GJ61h_EVFSzdZDbuwr7A_hQA-DtEO-SVlj1dzrq5gw",
+      "authorName": "Thomas Hall",
+      "rating": 5,
+      "text": "Seriously tasty food and good service.",
+      "reviewedAt": "2026-11-29T22:06:54.637Z",
+      "displayDate": "30 November 2026"
+    },
+    {
+      "id": "AbFvOqmQxoU9d30ukr0Ep0BSnZ3q_fviB2G1qm4GaPyV-ZjPgjxOh4grz8LibCL9HTbw6cqlE1t-0w",
+      "authorName": "Neil Milmine",
+      "rating": 5,
+      "text": "Wonderful food. Meat a specialty. Side salads and chips right up there. They have only a few tables in their very busy dining area",
+      "reviewedAt": "2026-11-29T04:56:10.899Z",
+      "displayDate": "29 November 2026"
+    },
     {
       "id": "AbFvOqnoxmvBJbA0ivmU7JmVPcc4QYT-zE-4zZUrOHsa7GF6uTYYw0lfUuL8rRhM_ae5yMejVyAISg",
       "authorName": "Francis Gabriel",
@@ -25,22 +41,6 @@
       "text": "(Translated by Google) Absolutely delicious!!! Maipucino wine, the meat was excellent, and the hand-cut empanadas were amazing. Not a crumb was left! (Original) Riquísimo culiaaaaa!!! Vino Maipucino, la carne muy buena y las empanadas cortadas a cuchillo una bomba. No quedaron ni las migas",
       "reviewedAt": "2026-11-22T01:06:51.399Z",
       "displayDate": "22 November 2026"
-    },
-    {
-      "id": "AbFvOqn3brcDMJzMTENUumiYnn9c_vsngOZ_P6aYnd3D_MwYkyhGgytdkrWkmz2hs3D5PBNccsmV",
-      "authorName": "Justin Boonzaier",
-      "rating": 5,
-      "text": "Awesome food, awesome service Seriously recommend the tomahawk steak",
-      "reviewedAt": "2026-11-18T05:58:27.229Z",
-      "displayDate": "18 November 2026"
-    },
-    {
-      "id": "AbFvOqn-UXIWoyUjS8ONnYFymIyb3MvGzL83koOwkH2_pA_BUmtGvgPe89VtDqo5D-Y-31H1p5mF",
-      "authorName": "Yaru雅茹",
-      "rating": 5,
-      "text": "(Translated by Google) Thank you to that pretty cashier girl; without you, we would have had to eat sandwiches tonight. (Original) 感谢收银员那位漂亮女生，没有你的话，晚上我们只能吃三文治",
-      "reviewedAt": "2026-11-17T07:56:48.032Z",
-      "displayDate": "17 November 2026"
     }
   ]
 }
