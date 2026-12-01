@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-11-30T00:31:30.038Z",
+  "updatedAt": "2026-12-01T08:36:53.131Z",
   "source": "google_business_profile",
   "reviews": [
+    {
+      "id": "AbFvOqmH2TV8yUXIVZCJWWzu7gK_ff6pmjfrIl0S_KmYWew-wKqrQsySx3JeRaqgvM-bFtIXXDYfRQ",
+      "authorName": "ANNE MARIE C",
+      "rating": 5,
+      "text": "(Translated by Google) Fantastic dinner yesterday at El Quincho in Riverside Market, Christchurch. We chose a Tomahawk steak, a magnificent New Zealand ribeye for two. Cooked Argentinian-style, it was delicious, served with fries and a lovely salad. On Candelaria's recommendation, we selected a very good Argentinian red wine. The service was attentive, friendly, and professional. We had a wonderful evening and thoroughly enjoyed our meal. A must-try experience in Christchurch! (Original) Super diner hier a Christchurch a El Quincho dans Riverside Market. Nous avons choisi un Tomawack, magnifique cote de boeuf néo zélandais pour 2. Cuison a l'Argentine, c'était un délice accompagné de frites et d'une belle salade. Sur recommandation de Candelaria nous avons choisi un très bon vin rouge argentin. Service attentif, sympa et professionnel. nous avons passé une très bonne soirée et nous sommes régalés. Une expérience a ne pas manquer a Christchurch!",
+      "reviewedAt": "2026-11-30T04:59:55.473Z",
+      "displayDate": "30 November 2026"
+    },
     {
       "id": "AbFvOqlEq_DuQ1TQ_Xo55dGOvARu4xuph5R5GJ61h_EVFSzdZDbuwr7A_hQA-DtEO-SVlj1dzrq5gw",
       "authorName": "Thomas Hall",
@@ -33,14 +41,6 @@
       "text": "We had a booking for 6.30 Sunday 21st and was greeted by Rose. We ordered the mix platter $96 and we're still talking about the delicious taste and tenderness of the beef,pork,chicken and chorizo tonour friendsand family recommending thry visit. Would have liked a bit more salsa and pesto. But all in all we throughly enjoyed the evening. Definitely thinking of bringing friends to your restaurant. God bless.",
       "reviewedAt": "2026-11-23T10:14:04.005Z",
       "displayDate": "23 November 2026"
-    },
-    {
-      "id": "AbFvOqkov6aVXvlKhjjorbg5U_QwXKLv16FhPXtyLy0LxTTrmjryETmT2Dz-KdP2L8alM03yfCMovA",
-      "authorName": "Lucas Ezequiel Blanes Pino",
-      "rating": 5,
-      "text": "(Translated by Google) Absolutely delicious!!! Maipucino wine, the meat was excellent, and the hand-cut empanadas were amazing. Not a crumb was left! (Original) Riquísimo culiaaaaa!!! Vino Maipucino, la carne muy buena y las empanadas cortadas a cuchillo una bomba. No quedaron ni las migas",
-      "reviewedAt": "2026-11-22T01:06:51.399Z",
-      "displayDate": "22 November 2026"
     }
   ]
 }
