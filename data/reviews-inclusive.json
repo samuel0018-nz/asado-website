@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-07T00:25:11.221Z",
+  "updatedAt": "2026-12-08T06:09:15.285Z",
   "source": "google_business_profile",
   "reviews": [
+    {
+      "id": "AbFvOqm5MGwYyZ2E4m3OStM5Fk5Tahr3QXPR74LI-jos3leoENOrtjTk-Ac89hqQ18rDfAJpA4x0Aw",
+      "authorName": "Guille U Denegri",
+      "rating": 5,
+      "text": "(Translated by Google) Lunch special until 4 pm Great service Good meat 🥩 Perfect stop for lunch or dinner in RiverSide (Original) Hay una oferta de lunch hasta las 4 pm Lindo trato Buena carne 🥩 Perfecta parada para comer o cenar en RiverSide",
+      "reviewedAt": "2026-12-07T02:50:03.312Z",
+      "displayDate": "7 December 2026"
+    },
     {
       "id": "AbFvOql58dN8V_XK6HJDcHWOyQErklxHWWYicSpyNPR0uURWtzafcdvc1YB8Ltps4CxectZth5f5ZA",
       "authorName": "rodrigo aros",
@@ -33,14 +41,6 @@
       "text": "Seriously tasty food and good service.",
       "reviewedAt": "2026-11-29T22:06:54.637Z",
       "displayDate": "30 November 2026"
-    },
-    {
-      "id": "AbFvOqmQxoU9d30ukr0Ep0BSnZ3q_fviB2G1qm4GaPyV-ZjPgjxOh4grz8LibCL9HTbw6cqlE1t-0w",
-      "authorName": "Neil Milmine",
-      "rating": 5,
-      "text": "Wonderful food. Meat a specialty. Side salads and chips right up there. They have only a few tables in their very busy dining area",
-      "reviewedAt": "2026-11-29T04:56:10.899Z",
-      "displayDate": "29 November 2026"
     }
   ]
 }

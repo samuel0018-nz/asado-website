@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-01T08:36:53.131Z",
+  "updatedAt": "2026-12-08T06:09:15.275Z",
   "source": "google_business_profile",
   "reviews": [
+    {
+      "id": "AbFvOqm5MGwYyZ2E4m3OStM5Fk5Tahr3QXPR74LI-jos3leoENOrtjTk-Ac89hqQ18rDfAJpA4x0Aw",
+      "authorName": "Guille U Denegri",
+      "rating": 5,
+      "text": "(Translated by Google) Lunch special until 4 pm Great service Good meat 🥩 Perfect stop for lunch or dinner in RiverSide (Original) Hay una oferta de lunch hasta las 4 pm Lindo trato Buena carne 🥩 Perfecta parada para comer o cenar en RiverSide",
+      "reviewedAt": "2026-12-07T02:50:03.312Z",
+      "displayDate": "7 December 2026"
+    },
     {
       "id": "AbFvOqmH2TV8yUXIVZCJWWzu7gK_ff6pmjfrIl0S_KmYWew-wKqrQsySx3JeRaqgvM-bFtIXXDYfRQ",
       "authorName": "ANNE MARIE C",
@@ -33,14 +41,6 @@
       "text": "(Translated by Google) A great spot not to be missed at Christchurch's Riverside Market! If you enjoy Argentinian-style grilled meat, especially New Zealand beef, you're in for a treat. The tomahawk steak, perfect for sharing or enjoying on your own, is a true delight: perfectly cooked, with tender, melt-in-your-mouth meat. The homemade fries and salad are also excellent. To finish, a delicious flan, paired with an excellent Argentinian Cabernet Sauvignon, perfectly complements this wonderful meal. A truly great experience and a place I highly recommend. Bravo! (Original) Une belle adresse à ne pas manquer au Riverside Market de Christchurch ! Si vous aimez la viande grillée à la façon argentine, avec du bœuf néo-zélandais, vous allez vous régaler. Le tomahawk, à partager à deux ou à savourer en solo, est un vrai délice : cuisson parfaite, viande tendre et fondante. Les frites maison et la salade sont également très bonnes. Pour finir, un délicieux flan, accompagné d’un excellent cabernet sauvignon argentin pour sublimer ce beau repas. Un très bon moment et une adresse que je recommande sans hésiter. Bravo",
       "reviewedAt": "2026-11-28T06:50:21.677Z",
       "displayDate": "28 November 2026"
-    },
-    {
-      "id": "AbFvOqkdVDoVf-BS_CF7ceXnC0T79SxtiRDX-VcQEITBWaXNQDroRCFkiD952oo4DuuR4tcN3T6-",
-      "authorName": "Luisa Nansen",
-      "rating": 5,
-      "text": "We had a booking for 6.30 Sunday 21st and was greeted by Rose. We ordered the mix platter $96 and we're still talking about the delicious taste and tenderness of the beef,pork,chicken and chorizo tonour friendsand family recommending thry visit. Would have liked a bit more salsa and pesto. But all in all we throughly enjoyed the evening. Definitely thinking of bringing friends to your restaurant. God bless.",
-      "reviewedAt": "2026-11-23T10:14:04.005Z",
-      "displayDate": "23 November 2026"
     }
   ]
 }
