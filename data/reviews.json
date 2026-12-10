@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-08T06:09:15.275Z",
+  "updatedAt": "2026-12-10T07:43:35.605Z",
   "source": "google_business_profile",
   "reviews": [
+    {
+      "id": "AbFvOqliE_5DpPBRZO4MPz5KvQBo814Gv_NtjZmDiPSYSNWy5zsQ_YYnhXQhepOijk3Yk0aHFGj09A",
+      "authorName": "Melinda Vander Reest",
+      "rating": 5,
+      "text": "Beautiful food and delightful service and recommendations with wine pairing. 🍷 Memorable!!",
+      "reviewedAt": "2026-12-09T06:09:02.625Z",
+      "displayDate": "9 December 2026"
+    },
     {
       "id": "AbFvOqm5MGwYyZ2E4m3OStM5Fk5Tahr3QXPR74LI-jos3leoENOrtjTk-Ac89hqQ18rDfAJpA4x0Aw",
       "authorName": "Guille U Denegri",
@@ -33,14 +41,6 @@
       "text": "Wonderful food. Meat a specialty. Side salads and chips right up there. They have only a few tables in their very busy dining area",
       "reviewedAt": "2026-11-29T04:56:10.899Z",
       "displayDate": "29 November 2026"
-    },
-    {
-      "id": "AbFvOqnoxmvBJbA0ivmU7JmVPcc4QYT-zE-4zZUrOHsa7GF6uTYYw0lfUuL8rRhM_ae5yMejVyAISg",
-      "authorName": "Francis Gabriel",
-      "rating": 5,
-      "text": "(Translated by Google) A great spot not to be missed at Christchurch's Riverside Market! If you enjoy Argentinian-style grilled meat, especially New Zealand beef, you're in for a treat. The tomahawk steak, perfect for sharing or enjoying on your own, is a true delight: perfectly cooked, with tender, melt-in-your-mouth meat. The homemade fries and salad are also excellent. To finish, a delicious flan, paired with an excellent Argentinian Cabernet Sauvignon, perfectly complements this wonderful meal. A truly great experience and a place I highly recommend. Bravo! (Original) Une belle adresse à ne pas manquer au Riverside Market de Christchurch ! Si vous aimez la viande grillée à la façon argentine, avec du bœuf néo-zélandais, vous allez vous régaler. Le tomahawk, à partager à deux ou à savourer en solo, est un vrai délice : cuisson parfaite, viande tendre et fondante. Les frites maison et la salade sont également très bonnes. Pour finir, un délicieux flan, accompagné d’un excellent cabernet sauvignon argentin pour sublimer ce beau repas. Un très bon moment et une adresse que je recommande sans hésiter. Bravo",
-      "reviewedAt": "2026-11-28T06:50:21.677Z",
-      "displayDate": "28 November 2026"
     }
   ]
 }
