@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-10T07:43:35.605Z",
+  "updatedAt": "2026-12-12T09:47:38.218Z",
   "source": "google_business_profile",
   "reviews": [
+    {
+      "id": "AbFvOqkxBmd0dsXjPPdTzRU-Mqwalj-Ng662iNe0AzQ0xYTWTxUV1otlDb4-8Bc_CtG1suEO4NBe",
+      "authorName": "Lucy Honey",
+      "rating": 5,
+      "text": "Absolutely delicious food and fantastic service. It was so lovely to stumble upon an authentic Argentinean Parrilla in Christchurch!! Honestly, the best steak we've had in years. The ribeye was cooked perfectly and was so succulent! The food is cooked with love, and it showed! Thank you so much for our lovely meals, El Quinco!! We'll be back next time we're in town 🥰🤗",
+      "reviewedAt": "2026-12-11T09:22:54.123Z",
+      "displayDate": "11 December 2026"
+    },
     {
       "id": "AbFvOqliE_5DpPBRZO4MPz5KvQBo814Gv_NtjZmDiPSYSNWy5zsQ_YYnhXQhepOijk3Yk0aHFGj09A",
       "authorName": "Melinda Vander Reest",
@@ -33,14 +41,6 @@
       "text": "Seriously tasty food and good service.",
       "reviewedAt": "2026-11-29T22:06:54.637Z",
       "displayDate": "30 November 2026"
-    },
-    {
-      "id": "AbFvOqmQxoU9d30ukr0Ep0BSnZ3q_fviB2G1qm4GaPyV-ZjPgjxOh4grz8LibCL9HTbw6cqlE1t-0w",
-      "authorName": "Neil Milmine",
-      "rating": 5,
-      "text": "Wonderful food. Meat a specialty. Side salads and chips right up there. They have only a few tables in their very busy dining area",
-      "reviewedAt": "2026-11-29T04:56:10.899Z",
-      "displayDate": "29 November 2026"
     }
   ]
 }

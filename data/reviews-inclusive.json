@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-10T07:43:35.617Z",
+  "updatedAt": "2026-12-12T09:47:38.225Z",
   "source": "google_business_profile",
   "reviews": [
+    {
+      "id": "AbFvOqkxBmd0dsXjPPdTzRU-Mqwalj-Ng662iNe0AzQ0xYTWTxUV1otlDb4-8Bc_CtG1suEO4NBe",
+      "authorName": "Lucy Honey",
+      "rating": 5,
+      "text": "Absolutely delicious food and fantastic service. It was so lovely to stumble upon an authentic Argentinean Parrilla in Christchurch!! Honestly, the best steak we've had in years. The ribeye was cooked perfectly and was so succulent! The food is cooked with love, and it showed! Thank you so much for our lovely meals, El Quinco!! We'll be back next time we're in town 🥰🤗",
+      "reviewedAt": "2026-12-11T09:22:54.123Z",
+      "displayDate": "11 December 2026"
+    },
     {
       "id": "AbFvOqliE_5DpPBRZO4MPz5KvQBo814Gv_NtjZmDiPSYSNWy5zsQ_YYnhXQhepOijk3Yk0aHFGj09A",
       "authorName": "Melinda Vander Reest",
@@ -33,14 +41,6 @@
       "text": "",
       "reviewedAt": "2026-12-01T08:32:35.860Z",
       "displayDate": "1 December 2026"
-    },
-    {
-      "id": "AbFvOqmH2TV8yUXIVZCJWWzu7gK_ff6pmjfrIl0S_KmYWew-wKqrQsySx3JeRaqgvM-bFtIXXDYfRQ",
-      "authorName": "ANNE MARIE C",
-      "rating": 5,
-      "text": "(Translated by Google) Fantastic dinner yesterday at El Quincho in Riverside Market, Christchurch. We chose a Tomahawk steak, a magnificent New Zealand ribeye for two. Cooked Argentinian-style, it was delicious, served with fries and a lovely salad. On Candelaria's recommendation, we selected a very good Argentinian red wine. The service was attentive, friendly, and professional. We had a wonderful evening and thoroughly enjoyed our meal. A must-try experience in Christchurch! (Original) Super diner hier a Christchurch a El Quincho dans Riverside Market. Nous avons choisi un Tomawack, magnifique cote de boeuf néo zélandais pour 2. Cuison a l'Argentine, c'était un délice accompagné de frites et d'une belle salade. Sur recommandation de Candelaria nous avons choisi un très bon vin rouge argentin. Service attentif, sympa et professionnel. nous avons passé une très bonne soirée et nous sommes régalés. Une expérience a ne pas manquer a Christchurch!",
-      "reviewedAt": "2026-11-30T04:59:55.473Z",
-      "displayDate": "30 November 2026"
     }
   ]
 }
