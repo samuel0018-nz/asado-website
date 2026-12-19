@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-12T09:47:38.225Z",
+  "updatedAt": "2026-12-19T21:31:05.171Z",
   "source": "google_business_profile",
   "reviews": [
+    {
+      "id": "AbFvOqntyAJIqnMcz9i5FTLlZZv_xdDZYAEaProxz7xweE8dSSIuPKFUtq8-FXGlyq5t_NiQegEY",
+      "authorName": "Cindy Mao",
+      "rating": 5,
+      "text": "The BEST lamb that we have eaten in NZ!",
+      "reviewedAt": "2026-12-17T02:36:22.051Z",
+      "displayDate": "17 December 2026"
+    },
     {
       "id": "AbFvOqkxBmd0dsXjPPdTzRU-Mqwalj-Ng662iNe0AzQ0xYTWTxUV1otlDb4-8Bc_CtG1suEO4NBe",
       "authorName": "Lucy Honey",
@@ -33,14 +41,6 @@
       "text": "",
       "reviewedAt": "2026-12-06T00:32:06.489Z",
       "displayDate": "6 December 2026"
-    },
-    {
-      "id": "AbFvOqn9-InSK4L-YGkOwrW0fQM3KqXmxAasC0sonI4XaBjkg01EY6ulBDgrF68joWKG4z-JmB_Qzw",
-      "authorName": "Paula Galarza",
-      "rating": 5,
-      "text": "",
-      "reviewedAt": "2026-12-01T08:32:35.860Z",
-      "displayDate": "1 December 2026"
     }
   ]
 }

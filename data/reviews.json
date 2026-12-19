@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-12T09:47:38.218Z",
+  "updatedAt": "2026-12-19T21:31:05.159Z",
   "source": "google_business_profile",
   "reviews": [
+    {
+      "id": "AbFvOqntyAJIqnMcz9i5FTLlZZv_xdDZYAEaProxz7xweE8dSSIuPKFUtq8-FXGlyq5t_NiQegEY",
+      "authorName": "Cindy Mao",
+      "rating": 5,
+      "text": "The BEST lamb that we have eaten in NZ!",
+      "reviewedAt": "2026-12-17T02:36:22.051Z",
+      "displayDate": "17 December 2026"
+    },
     {
       "id": "AbFvOqkxBmd0dsXjPPdTzRU-Mqwalj-Ng662iNe0AzQ0xYTWTxUV1otlDb4-8Bc_CtG1suEO4NBe",
       "authorName": "Lucy Honey",
@@ -32,14 +40,6 @@
       "rating": 5,
       "text": "(Translated by Google) Fantastic dinner yesterday at El Quincho in Riverside Market, Christchurch. We chose a Tomahawk steak, a magnificent New Zealand ribeye for two. Cooked Argentinian-style, it was delicious, served with fries and a lovely salad. On Candelaria's recommendation, we selected a very good Argentinian red wine. The service was attentive, friendly, and professional. We had a wonderful evening and thoroughly enjoyed our meal. A must-try experience in Christchurch! (Original) Super diner hier a Christchurch a El Quincho dans Riverside Market. Nous avons choisi un Tomawack, magnifique cote de boeuf néo zélandais pour 2. Cuison a l'Argentine, c'était un délice accompagné de frites et d'une belle salade. Sur recommandation de Candelaria nous avons choisi un très bon vin rouge argentin. Service attentif, sympa et professionnel. nous avons passé une très bonne soirée et nous sommes régalés. Une expérience a ne pas manquer a Christchurch!",
       "reviewedAt": "2026-11-30T04:59:55.473Z",
-      "displayDate": "30 November 2026"
-    },
-    {
-      "id": "AbFvOqlEq_DuQ1TQ_Xo55dGOvARu4xuph5R5GJ61h_EVFSzdZDbuwr7A_hQA-DtEO-SVlj1dzrq5gw",
-      "authorName": "Thomas Hall",
-      "rating": 5,
-      "text": "Seriously tasty food and good service.",
-      "reviewedAt": "2026-11-29T22:06:54.637Z",
       "displayDate": "30 November 2026"
     }
   ]
