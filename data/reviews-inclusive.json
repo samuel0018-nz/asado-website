@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-19T21:31:05.171Z",
+  "updatedAt": "2026-12-24T23:06:54.215Z",
   "source": "google_business_profile",
   "reviews": [
+    {
+      "id": "AbFvOqlRGigPpNDeOhGItws2VTysd_2Yx50HMhs8sbQ4u8zn-MHQSnrAIYT-r-1qgw_Pzj60sjuYrg",
+      "authorName": "Miguel von Conta",
+      "rating": 5,
+      "text": "",
+      "reviewedAt": "2026-12-24T02:59:16.724Z",
+      "displayDate": "24 December 2026"
+    },
     {
       "id": "AbFvOqntyAJIqnMcz9i5FTLlZZv_xdDZYAEaProxz7xweE8dSSIuPKFUtq8-FXGlyq5t_NiQegEY",
       "authorName": "Cindy Mao",
@@ -33,14 +41,6 @@
       "text": "(Translated by Google) Lunch special until 4 pm Great service Good meat 🥩 Perfect stop for lunch or dinner in RiverSide (Original) Hay una oferta de lunch hasta las 4 pm Lindo trato Buena carne 🥩 Perfecta parada para comer o cenar en RiverSide",
       "reviewedAt": "2026-12-07T02:50:03.312Z",
       "displayDate": "7 December 2026"
-    },
-    {
-      "id": "AbFvOql58dN8V_XK6HJDcHWOyQErklxHWWYicSpyNPR0uURWtzafcdvc1YB8Ltps4CxectZth5f5ZA",
-      "authorName": "rodrigo aros",
-      "rating": 5,
-      "text": "",
-      "reviewedAt": "2026-12-06T00:32:06.489Z",
-      "displayDate": "6 December 2026"
     }
   ]
 }
